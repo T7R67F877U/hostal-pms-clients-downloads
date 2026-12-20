@@ -31,11 +31,13 @@
 2. كليك يمين على الملف ← **Extract All** (أو 7-Zip / WinRAR) واختار مكان فك الضغط.
 3. افتح الفولدر اللي ظهر واسمه **Hostal PMS Clients-win32-x64**.
 4. شغّل **Hostal PMS Clients.exe**.
-5. لو ظهر تحذير ويندوز الأزرق (SmartScreen): اضغط **More info** ثم **Run anyway**. التحذير ده لأن البرنامج مش موقّع بشهادة مدفوعة، مش لأن فيه مشكلة.
+5. لو ظهر تحذير ويندوز الأزرق (SmartScreen): اضغط **More info** ثم **Run anyway**.
+   البرنامج لسه مش موقّع بشهادة ويندوز مدفوعة (الشهادة سنوية وبتكلفة)، فالتحذير معناه إن ويندوز مش عارف المطوّر — مش إن الملف فيه فيروس.
+   **ولو ويندوز قال إن الملف خطر، أو الملف مش نازل من صفحة الإصدار الرسمية دي — متشغّلوش.**
 
 ![الخطوة 2 — فك الضغط وافتح البرنامج](docs/02-extract.png)
 
-![الخطوة 3 — لو ظهر تحذير ويندوز](docs/03-warning.png)
+![الخطوة 3 — لو ظهر تحذير ويندوز](docs/03-windows-warning.png)
 
 6. اختياري: كليك يمين على الـ exe ← **Send to** ← **Desktop (create shortcut)** عشان تفتحه من سطح المكتب.
 
@@ -50,6 +52,7 @@
 - التطبيق بيفتح نسخة العملاء: https://hostal-pms-clients.netlify.app
 - الأندرويد: أندرويد 7.0 أو أحدث.
 - الويندوز: ويندوز 10 أو 11 (64 بت).
+- اتأكدنا من البناء والتوقيع والتحميل، والتشغيل على جهاز ويندوز أو أندرويد حقيقي لسه محتاج أول تجربة عميل.
 - لو حصلت مشكلة في التحميل أو التشغيل، تواصل معانا: واتساب / جوال 0534948615 — bobbmw2015@yahoo.com
 
 ---
@@ -83,11 +86,13 @@ Open the releases page: **[Releases → v0.4.0](https://github.com/T7R67F877U/ho
 2. Right-click the file → **Extract All** (or use 7-Zip / WinRAR) and pick a folder.
 3. Open the extracted folder **Hostal PMS Clients-win32-x64**.
 4. Run **Hostal PMS Clients.exe**.
-5. If the blue Windows SmartScreen warning appears, click **More info**, then **Run anyway**. The warning is only because the app is not signed with a paid certificate.
+5. If the blue Windows SmartScreen warning appears, click **More info**, then **Run anyway**.
+   The app is not yet signed with a paid Windows certificate (the certificate is annual and paid), so the warning means Windows does not recognize the developer — it does not mean the file contains a virus.
+   **If Windows reports the file as a threat, or the file did not come from this official release page, do not run it.**
 
 ![Step 2 — extract the zip and open the program](docs/02-extract.png)
 
-![Step 3 — if the Windows warning appears](docs/03-warning.png)
+![Step 3 — if the Windows warning appears](docs/03-windows-warning.png)
 
 6. Optional: right-click the .exe → **Send to** → **Desktop (create shortcut)**.
 
@@ -102,4 +107,5 @@ Open the releases page: **[Releases → v0.4.0](https://github.com/T7R67F877U/ho
 - The app opens the client edition: https://hostal-pms-clients.netlify.app
 - Android: Android 7.0 or newer.
 - Windows: Windows 10 or 11 (64-bit).
+- The build, the signing and the download have been verified; running it on a real Windows or Android device is still pending a first customer trial.
 - If you hit any problem downloading or running it, contact us: WhatsApp / mobile 0534948615 — bobbmw2015@yahoo.com
