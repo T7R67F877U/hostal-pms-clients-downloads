@@ -6,8 +6,7 @@
 نزّل `Hostal-PMS-Clients-Android.apk` من صفحة الإصدارات وثبّته. قد يطلب الهاتف السماح بالتثبيت من مصدر غير معروف.
 
 ## الويندوز
-1. نزّل الأجزاء الأربعة `Hostal-PMS-Clients-Windows.zip.part1` إلى `part4` وملف `Hostal-PMS-Clients-Windows-install.bat` في نفس المجلد.
-2. اضغط دبل كليك على `install.bat` — يجمع الأجزاء ويفك الضغط ويطلع فولدر «Hostal PMS Clients-win32-x64».
-3. افتح الفولدر وشغّل `Hostal PMS Clients.exe`.
+نزّل `Hostal-PMS-Clients-Windows.zip` (حوالي 90 ميجا) وفك الضغط، ثم افتح فولدر `Hostal PMS Clients-win32-x64` وشغّل `Hostal PMS Clients.exe`.
+أول تشغيل قد يظهر تنبيه SmartScreen (تطبيق غير موقّع بشهادة مدفوعة): اضغط More info ثم Run anyway.
 
 التطبيق يفتح نسخة العملاء: https://hostal-pms-clients.netlify.app
